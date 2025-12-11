@@ -15,12 +15,6 @@
 ### About Me
 I'm Francis, and I'm passionate about coding and technology. I enjoy exploring new ideas, solving problems, and collaborating with others to create innovative solutions. I'm constantly learning and expanding my skills to stay up-to-date with the latest developments in the industry.
 
-### GitHub Stats
-<div align="center">
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=kindredfp&show_icons=true&locale=en&theme=radical" alt="kindredfp" width="49%">
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kindredfp&theme=radical" alt="kindredfp" width="49%">
-</div>
-
 <br>
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=kindredfp)
